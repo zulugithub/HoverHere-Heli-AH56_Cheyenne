@@ -1,0 +1,21 @@
+# HoverHere helicopter repository
+
+# Exporter output: the pack is published as a release asset, not committed
+004_Pack/
+
+# Blender backups and temporary files
+*.blend1
+*.blend2
+*.blend@
+*_backup_*.blend
+quit.blend
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Photoshop files: committed as 7-Zip archives <name>.psd.7z, unpack them with unzip_psds.bat
+*.psd
+*.PSD
+*.7z.part*
